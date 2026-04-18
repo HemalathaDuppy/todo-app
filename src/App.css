@@ -36,3 +36,22 @@
     transform: rotate(360deg);
   }
 }
+
+.App {
+text-align: center;
+margin-top: 40px;
+}
+
+input {
+padding: 8px;
+margin-right: 10px;
+}
+
+button {
+padding: 6px 10px;
+}
+
+li {
+list-style: none;
+margin: 10px;
+}
